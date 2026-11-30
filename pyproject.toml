@@ -1,5 +1,5 @@
 [project]
-name = "doc-processor"
+name = "doc-processor" 
 version = "0.1.0"
 description = "Document Management and Processing System built with FastAPI and PostgreSQL"
 requires-python = ">=3.11"
