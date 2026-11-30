@@ -3,7 +3,7 @@
 A modular backend application built with **FastAPI** and **PostgreSQL** for multi-user PDF document management, asynchronous text extraction, full-text search, RBAC authorization, and scoped external API key integrations.
 
 ---
-
+ 
 ## Quickstart
 
 ### 1. Create Virtual Environment & Install Dependencies
